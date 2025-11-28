@@ -1,0 +1,53 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using TonySuccarBackendAssessment.Dtos;
+using TonySuccarBackendAssessment.Enums;
+using TonySuccarBackendAssessment.Exceptions;
+using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Services;
+
+namespace TonySuccarBackendAssessment.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class UsersController : ControllerBase
+    {
+        private readonly IUserService _userService;
+        private readonly IOtpService _otpService;
+
+        public UsersController(IUserService userService, IOtpService otpService)
+        {
+            _userService = userService;
+            _otpService = otpService;
+        }
+
+        [HttpPost("create")]
+        public async Task<IActionResult> Create([FromBody] CreateUserDto dto, CancellationToken ct)
+        {
+            try
+            {
+                var created = await _userService.CreateUserAsync(dto, ct);
+                var result = new UserResponseDto
+                {
+                    Id = created.Id,
+                    FullName = created.FullName,
+                    Email = created.Email,
+                    ICNumber = created.ICNumber,
+                    MobileNumber = created.MobileNumber,
+                    IsMobileVerified = created.IsMobileVerified,
+                    IsEmailVerified = created.IsEmailVerified,
+                    PrivacyPolicyAccepted = created.PrivacyPolicyAccepted,
+                    BiometricsEnabled = created.BiometricsEnabled,
+                    CreatedAt = created.CreatedAt,
+                    UpdatedAt = created.UpdatedAt
+                };
+                return CreatedAtAction(nameof(Create), new { id = created.Id }, result);
+            }
+            catch (DuplicateUserException dex)
+            {
+                // return 409 Conflict or 400 BadRequest — 409 is appropriate for duplicates
+                return Conflict(new { message = "Account already exists", detail = dex.Message, field = dex.Field });
+            }
+        }
+
+    }
+}

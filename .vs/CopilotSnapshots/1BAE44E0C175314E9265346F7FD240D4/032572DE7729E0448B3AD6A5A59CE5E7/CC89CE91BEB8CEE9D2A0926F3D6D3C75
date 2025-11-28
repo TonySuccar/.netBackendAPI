@@ -1,0 +1,25 @@
+﻿using Microsoft.EntityFrameworkCore;
+using TonySuccarBackendAssessment.Data;
+using TonySuccarBackendAssessment.Models;
+
+namespace TonySuccarBackendAssessment.Services
+{
+    public class UserService : IUserService
+    {
+        private readonly AppDbContext _context;
+
+        public UserService(AppDbContext context)
+        {
+            _context = context;
+        }
+
+        // Check if user exists by IC number
+        public async Task<User?> GetUserByICNumberAsync(string icNumber)
+        {
+            return await _context.Users
+                .AsNoTracking() // Read-only, faster
+                .FirstOrDefaultAsync(u => u.ICNumber == icNumber);
+        }
+
+    }
+}

@@ -1,0 +1,25 @@
+﻿using TonySuccarBackendAssessment.Enums;
+
+namespace TonySuccarBackendAssessment.Dtos
+{
+    /// <summary>
+    /// Response DTO for OTP sending operations
+    /// </summary>
+    public class OtpResponseDto
+    {
+        /// <summary>OTP record unique identifier</summary>
+        public Guid Id { get; set; }
+
+        /// <summary>User ID associated with this OTP</summary>
+        public Guid UserId { get; set; }
+
+        /// <summary>OTP type (Email or Mobile)</summary>
+        public OtpType Type { get; set; }
+
+        /// <summary>OTP expiration timestamp (UTC)</summary>
+        public DateTime ExpiresAt { get; set; }
+
+        /// <summary>Confirmation message with destination information</summary>
+        public string Message { get; set; } = null!;
+    }
+}

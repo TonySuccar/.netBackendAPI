@@ -1,0 +1,72 @@
+﻿using TonySuccarBackendAssessment.Services;
+using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Dtos;
+using TonySuccarBackendAssessment.Enums;
+using Microsoft.AspNetCore.Mvc;
+
+namespace TonySuccarBackendAssessment.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class UsersController : ControllerBase
+    {
+        private readonly IUserService _userService;
+        private readonly IOtpService _otp_service;
+
+        public UsersController(IUserService userService, IOtpService otpService)
+        {
+            _userService = userService;
+            _otp_service = otpService;
+        }
+
+        // POST api/users/create
+        [HttpPost("create")]
+        public async Task<IActionResult> Create([FromBody] CreateUserDto request)
+        {
+            if (!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            var (user, error) = await _user_service.CreateUserAsync(request);
+            if (error != null)
+                return Conflict(new { error });
+
+            return CreatedAtAction(nameof(GetByIc), new { icNumber = user!.ICNumber }, new { id = user.Id, icNumber = user.ICNumber });
+        }
+
+        // POST api/users/send-otp
+        [HttpPost("send-otp")]
+        public async Task<IActionResult> SendOtp([FromQuery] string icNumber)
+        {
+            if (string.IsNullOrWhiteSpace(icNumber))
+                return BadRequest("IC number is required.");
+
+            var user = await _userService.GetUserByICNumberAsync(icNumber);
+            if (user == null)
+                return NotFound("User not found.");
+
+            // create OTP for email and mobile (separate codes)
+            var emailOtp = await _otp_service.CreateOtpAsync(user, OtpType.Email, TimeSpan.FromMinutes(10));
+            var mobileOtp = await _otp_service.CreateOtpAsync(user, OtpType.Mobile, TimeSpan.FromMinutes(10));
+
+            // Simulate sending
+            await _otp_service.SendOtpAsync(emailOtp);
+            await _otp_service.SendOtpAsync(mobileOtp);
+
+            return Ok(new { message = "OTPs created and simulated send completed.", emailOtpId = emailOtp.Id, mobileOtpId = mobileOtp.Id });
+        }
+
+        // GET api/users?icNumber=xxx
+        [HttpGet]
+        public async Task<IActionResult> GetByIc([FromQuery] string icNumber)
+        {
+            if (string.IsNullOrWhiteSpace(icNumber))
+                return BadRequest("IC number is required.");
+
+            var user = await _userService.GetUserByICNumberAsync(icNumber);
+            if (user == null)
+                return NotFound("User not found.");
+
+            return Ok(new { id = user.Id, fullName = user.FullName, icNumber = user.ICNumber, email = user.Email, mobile = user.MobileNumber });
+        }
+    }
+}

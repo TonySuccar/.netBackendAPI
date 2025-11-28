@@ -1,0 +1,7 @@
+﻿using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Dtos;
+
+public interface IUserService
+{
+
+}

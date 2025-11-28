@@ -1,0 +1,19 @@
+﻿using TonySuccarBackendAssessment.Enums;
+
+namespace TonySuccarBackendAssessment.Dtos
+{
+    /// <summary>
+    /// Response DTO for OTP verification operations
+    /// </summary>
+    public class VerifyOtpResponseDto
+    {
+        /// <summary>Whether the OTP verification was successful</summary>
+        public bool IsValid { get; set; }
+
+        /// <summary>Detailed message about the verification result</summary>
+        public string Message { get; set; } = null!;
+
+        /// <summary>Type of verification that was attempted (Email or Mobile)</summary>
+        public OtpType? VerificationType { get; set; }
+    }
+}

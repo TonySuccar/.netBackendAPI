@@ -1,0 +1,62 @@
+﻿using Microsoft.EntityFrameworkCore;
+using TonySuccarBackendAssessment.Data;
+using TonySuccarBackendAssessment.Models;
+
+namespace TonySuccarBackendAssessment.Services
+{
+    public class UserService : IUserService
+    {
+        private readonly AppDbContext _context;
+
+        public UserService(AppDbContext context)
+        {
+            _context = context;
+        }
+
+        // Check if user exists by IC number
+        public async Task<User?> GetUserByICNumberAsync(string icNumber)
+        {
+            return await _context.Users
+                .AsNoTracking() // Read-only, faster
+                .FirstOrDefaultAsync(u => u.ICNumber == icNumber);
+        }
+
+        public async Task<(User? user, string? error)> CreateUserAsync(CreateUserRequest request)
+        {
+            // basic uniqueness checks
+            var existingIc = await _context.Users.AnyAsync(u => u.ICNumber == request.ICNumber);
+            if (existingIc)
+            {
+                return (null, "IC number already exists.");
+            }
+
+            var existingEmail = await _context.Users.AnyAsync(u => u.Email == request.Email);
+            if (existingEmail)
+            {
+                return (null, "Email already exists.");
+            }
+
+            var existingMobile = await _context.Users.AnyAsync(u => u.MobileNumber == request.MobileNumber);
+            if (existingMobile)
+            {
+                return (null, "Mobile number already exists.");
+            }
+
+            var user = new User
+            {
+                FullName = request.FullName,
+                ICNumber = request.ICNumber,
+                Email = request.Email,
+                MobileNumber = request.MobileNumber,
+                PrivacyPolicyAccepted = request.PrivacyPolicyAccepted,
+                CreatedAt = DateTime.UtcNow
+            };
+
+            _context.Users.Add(user);
+            await _context.SaveChangesAsync();
+
+            return (user, null);
+        }
+
+    }
+}

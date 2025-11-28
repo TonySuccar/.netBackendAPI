@@ -1,0 +1,34 @@
+﻿using TonySuccarBackendAssessment.Services;
+using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Dtos;
+using TonySuccarBackendAssessment.Enums;
+using Microsoft.AspNetCore.Mvc;
+
+namespace TonySuccarBackendAssessment.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class UsersController : ControllerBase
+    {
+        private readonly IUserService _userService;
+        private readonly IOtpService _otpService;
+
+        public UsersController(IUserService userService, IOtpService otpService)
+        {
+            _userService = userService;
+            _otpService = otpService;
+        }
+
+        [HttpPost]
+        public async Task<ActionResult<User>> CreateUser([FromBody] CreateUserDto createUserDto)
+        {
+            if (!ModelState.IsValid)
+            {
+                return BadRequest(ModelState);
+            }
+
+            var user = await _userService.CreateUserAsync(createUserDto);
+            return CreatedAtAction(nameof(CreateUser), new { id = user.Id }, user);
+        }
+    }
+}

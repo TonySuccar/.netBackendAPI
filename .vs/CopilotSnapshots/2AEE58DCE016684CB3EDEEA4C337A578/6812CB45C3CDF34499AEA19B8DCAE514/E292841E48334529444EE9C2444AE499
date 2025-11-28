@@ -1,0 +1,10 @@
+﻿using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Enums;
+
+namespace TonySuccarBackendAssessment.Services
+{
+    public interface IOtpService
+    {
+
+    }
+}

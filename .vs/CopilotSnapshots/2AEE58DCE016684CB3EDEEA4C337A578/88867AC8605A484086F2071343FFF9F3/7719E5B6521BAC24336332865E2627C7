@@ -1,0 +1,39 @@
+﻿using Microsoft.EntityFrameworkCore;
+using TonySuccarBackendAssessment.Data;
+using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Dtos;
+
+namespace TonySuccarBackendAssessment.Services
+{
+    public class UserService : IUserService
+    {
+        private readonly AppDbContext _context;
+
+        public UserService(AppDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<User> CreateUserAsync(CreateUserDto createUserDto)
+        {
+            var user = new User
+            {
+                FullName = createUserDto.FullName,
+                Email = createUserDto.Email,
+                ICNumber = createUserDto.ICNumber,
+                MobileNumber = createUserDto.MobileNumber,
+                PrivacyPolicyAccepted = createUserDto.PrivacyPolicyAccepted,
+                PinHash = null,
+                IsMobileVerified = false,
+                IsEmailVerified = false,
+                BiometricsEnabled = false,
+                CreatedAt = DateTime.UtcNow
+            };
+
+            _context.Users.Add(user);
+            await _context.SaveChangesAsync();
+
+            return user;
+        }
+    }
+}

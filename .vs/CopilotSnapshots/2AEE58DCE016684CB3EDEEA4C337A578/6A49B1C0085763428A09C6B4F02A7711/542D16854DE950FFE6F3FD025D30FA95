@@ -1,0 +1,114 @@
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using TonySuccarBackendAssessment.Dtos;
+using TonySuccarBackendAssessment.Services;
+
+namespace TonySuccarBackendAssessment.Controllers
+{
+    /// <summary>
+    /// API endpoints for OTP (One-Time Password) management
+    /// </summary>
+    [Route("api/[controller]")]
+    [ApiController]
+    public class OtpsController : ControllerBase
+    {
+        private readonly IOtpService _otpService;
+
+        public OtpsController(IOtpService otpService)
+        {
+            _otpService = otpService;
+        }
+
+        /// <summary>
+        /// Send OTP to user via email or mobile
+        /// </summary>
+        /// <param name="dto">OTP send request details</param>
+        /// <param name="ct">Cancellation token</param>
+        /// <returns>OTP send confirmation</returns>
+        /// <remarks>
+        /// Sample request:
+        /// 
+        ///     POST /api/otps/send
+        ///     {
+        ///       "userId": "550e8400-e29b-41d4-a716-446655440000",
+        ///       "otpType": 0
+        ///     }
+        /// 
+        /// OtpType values:
+        /// - 0 = Email
+        /// - 1 = Mobile
+        /// </remarks>
+        [HttpPost("send")]
+        [ProducesResponseType(typeof(OtpResponseDto), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(object), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(object), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(object), StatusCodes.Status500InternalServerError)]
+        public async Task<IActionResult> SendOtp([FromBody] SendOtpDto dto, CancellationToken ct)
+        {
+            try
+            {
+                if (!ModelState.IsValid)
+                {
+                    return BadRequest(ModelState);
+                }
+
+                var result = await _otpService.SendOtpAsync(dto, ct);
+                return Ok(result);
+            }
+            catch (InvalidOperationException ex)
+            {
+                return NotFound(new { message = ex.Message });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(StatusCodes.Status500InternalServerError, 
+                    new { message = "An error occurred while sending OTP", detail = ex.Message });
+            }
+        }
+
+        /// <summary>
+        /// Verify OTP code submitted by user
+        /// </summary>
+        /// <param name="dto">OTP verification details</param>
+        /// <param name="ct">Cancellation token</param>
+        /// <returns>OTP verification result</returns>
+        /// <remarks>
+        /// Sample request:
+        /// 
+        ///     POST /api/otps/verify
+        ///     {
+        ///       "userId": "550e8400-e29b-41d4-a716-446655440000",
+        ///       "code": "123456",
+        ///       "otpType": 0
+        ///     }
+        /// </remarks>
+        [HttpPost("verify")]
+        [ProducesResponseType(typeof(VerifyOtpResponseDto), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(object), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(object), StatusCodes.Status500InternalServerError)]
+        public async Task<IActionResult> VerifyOtp([FromBody] VerifyOtpDto dto, CancellationToken ct)
+        {
+            try
+            {
+                if (!ModelState.IsValid)
+                {
+                    return BadRequest(ModelState);
+                }
+
+                var result = await _otpService.VerifyOtpAsync(dto, ct);
+                
+                if (!result.IsValid)
+                {
+                    return BadRequest(result);
+                }
+
+                return Ok(result);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(StatusCodes.Status500InternalServerError, 
+                    new { message = "An error occurred while verifying OTP", detail = ex.Message });
+            }
+        }
+    }
+}

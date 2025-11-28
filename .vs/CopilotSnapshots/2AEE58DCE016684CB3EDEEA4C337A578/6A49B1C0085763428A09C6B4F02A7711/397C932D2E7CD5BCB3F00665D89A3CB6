@@ -1,0 +1,75 @@
+﻿using Microsoft.EntityFrameworkCore;
+using TonySuccarBackendAssessment.Data;
+using TonySuccarBackendAssessment.Services;
+using TonySuccarBackendAssessment.Extensions;
+using System.Reflection;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+
+builder.Services.AddControllers();
+// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new Microsoft.OpenApi.Models.OpenApiInfo
+    {
+        Title = "TonySuccar Backend Assessment API",
+        Version = "v1.0.0",
+        Description = "Secure authentication and OTP verification system with PIN management",
+        Contact = new Microsoft.OpenApi.Models.OpenApiContact
+        {
+            Name = "Development Team",
+            Email = "support@example.com"
+        },
+        License = new Microsoft.OpenApi.Models.OpenApiLicense
+        {
+            Name = "Internal Use",
+            Url = new Uri("https://example.com/license")
+        }
+    });
+
+    // Include XML documentation from comments
+    var xmlFile = $"{Assembly.GetExecutingAssembly().GetName().Name}.xml";
+    var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
+    if (File.Exists(xmlPath))
+    {
+        options.IncludeXmlComments(xmlPath);
+    }
+});
+
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+// Add application logging
+builder.Services.AddApplicationLogging(builder.Configuration);
+
+// register application services
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<IOtpService, OtpService>();
+
+var app = builder.Build();
+
+// Configure the HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/swagger/v1/swagger.json", "TonySuccar API v1.0");
+        options.RoutePrefix = string.Empty; // Set Swagger UI at root
+        options.DefaultModelsExpandDepth(2);
+        options.DefaultModelExpandDepth(2);
+    });
+}
+
+app.UseHttpsRedirection();
+
+// Add request logging middleware early in the pipeline
+app.UseRequestLogging();
+
+app.UseAuthorization();
+
+app.MapControllers();
+
+app.Run();

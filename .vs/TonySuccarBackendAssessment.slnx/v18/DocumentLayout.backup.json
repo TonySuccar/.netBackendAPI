@@ -1,0 +1,695 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128150559_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TonySuccarBackendAssessment\\Migrations\\20251128150559_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\data\\appdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\data\\appdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\tonysuccarbackendassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\tonysuccarbackendassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\FIX_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FIX_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\DEBUGGING_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DEBUGGING_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128144613_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TonySuccarBackendAssessment\\Migrations\\20251128144613_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128144445_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TonySuccarBackendAssessment\\Migrations\\20251128144445_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128143820_SeedDataFixed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TonySuccarBackendAssessment\\Migrations\\20251128143820_SeedDataFixed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128143457_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TonySuccarBackendAssessment\\Migrations\\20251128143457_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\utilities\\otputility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\utilities\\otputility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\appsettings.example.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.example.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\extensions\\loggingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\extensions\\loggingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\verifyotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\verifyotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\otpresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\otpresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\confirmpindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\confirmpindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\utilities\\pinhashingutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\utilities\\pinhashingutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\createpindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\createpindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\pinresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\pinresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\sendotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\sendotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\updatebiometricsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\updatebiometricsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\updateprivacypolicydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\updateprivacypolicydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\updatesettingsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\updatesettingsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\verifyotpresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\verifyotpresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\services\\iotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\services\\iotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\controllers\\otpscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\controllers\\otpscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\dtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\dtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\exceptions\\duplicateuserexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\exceptions\\duplicateuserexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\enums\\otptype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\enums\\otptype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|c:\\users\\tony\\source\\repos\\tonysuccarbackendassessment\\tonysuccarbackendassessment\\models\\otp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C787718E-73C9-1D66-4C17-1988514F2717}|TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj|solutionrelative:tonysuccarbackendassessment\\models\\otp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\SWAGGER_SETUP.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SWAGGER_SETUP.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251128150559_SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128150559_SeedData.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Migrations\\20251128150559_SeedData.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128150559_SeedData.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Migrations\\20251128150559_SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:05:59.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DEBUGGING_GUIDE.md",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\DEBUGGING_GUIDE.md",
+              "RelativeDocumentMoniker": "DEBUGGING_GUIDE.md",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\DEBUGGING_GUIDE.md",
+              "RelativeToolTip": "DEBUGGING_GUIDE.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-28T15:01:35.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251128143820_SeedDataFixed.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128143820_SeedDataFixed.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Migrations\\20251128143820_SeedDataFixed.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128143820_SeedDataFixed.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Migrations\\20251128143820_SeedDataFixed.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:38:20.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TonySuccarBackendAssessment.csproj",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\TonySuccarBackendAssessment.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-27T18:47:19.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext .cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Data\\AppDbContext .cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Data\\AppDbContext .cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Data\\AppDbContext .cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Data\\AppDbContext .cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:59:37.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FIX_SUMMARY.md",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\FIX_SUMMARY.md",
+              "RelativeDocumentMoniker": "FIX_SUMMARY.md",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\FIX_SUMMARY.md",
+              "RelativeToolTip": "FIX_SUMMARY.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-28T15:01:47.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RequestLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Middleware\\RequestLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Middleware\\RequestLoggingMiddleware.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:18:26.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SWAGGER_SETUP.md",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\SWAGGER_SETUP.md",
+              "RelativeDocumentMoniker": "SWAGGER_SETUP.md",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\SWAGGER_SETUP.md",
+              "RelativeToolTip": "SWAGGER_SETUP.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-28T14:57:25.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251128143457_SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128143457_SeedData.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Migrations\\20251128143457_SeedData.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128143457_SeedData.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Migrations\\20251128143457_SeedData.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:34:58.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\appsettings.json",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\appsettings.json",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\appsettings.json",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T09:25:37.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251128144613_SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128144613_SeedData.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Migrations\\20251128144613_SeedData.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128144613_SeedData.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Migrations\\20251128144613_SeedData.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:46:13.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-28T14:15:36.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251128144445_SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128144445_SeedData.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Migrations\\20251128144445_SeedData.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Migrations\\20251128144445_SeedData.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Migrations\\20251128144445_SeedData.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:44:45.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoggingExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Extensions\\LoggingExtensions.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Extensions\\LoggingExtensions.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Extensions\\LoggingExtensions.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Extensions\\LoggingExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:18:38.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OtpUtility.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Utilities\\OtpUtility.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Utilities\\OtpUtility.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Utilities\\OtpUtility.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Utilities\\OtpUtility.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:04:07.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-28T14:24:11.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.example.json",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\appsettings.example.json",
+              "RelativeDocumentMoniker": "appsettings.example.json",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\appsettings.example.json",
+              "RelativeToolTip": "appsettings.example.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T14:24:22.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\appsettings.Development.json",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T14:24:32.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\UserService.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Services\\UserService.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAADwv/YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:24:11.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OtpService.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\OtpService.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Services\\OtpService.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\OtpService.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Services\\OtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:35:48.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VerifyOtpDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\VerifyOtpDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\VerifyOtpDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\VerifyOtpDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\VerifyOtpDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:54:10.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OtpResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\OtpResponseDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\OtpResponseDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\OtpResponseDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\OtpResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA9wA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:39:44.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConfirmPinDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\ConfirmPinDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\ConfirmPinDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\ConfirmPinDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\ConfirmPinDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:08:30.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PinHashingUtility.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Utilities\\PinHashingUtility.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Utilities\\PinHashingUtility.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Utilities\\PinHashingUtility.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Utilities\\PinHashingUtility.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:08:13.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\IUserService.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:19:11.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA9wM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:09:19.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreatePinDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\CreatePinDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\CreatePinDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\CreatePinDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\CreatePinDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:08:22.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:47:50.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PinResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\PinResponseDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\PinResponseDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\PinResponseDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\PinResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:08:38.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SendOtpDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\SendOtpDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\SendOtpDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\SendOtpDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\SendOtpDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:39:37.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateBiometricsDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UpdateBiometricsDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\UpdateBiometricsDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UpdateBiometricsDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\UpdateBiometricsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:01:49.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UpdatePrivacyPolicyDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UpdatePrivacyPolicyDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\UpdatePrivacyPolicyDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UpdatePrivacyPolicyDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\UpdatePrivacyPolicyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:01:42.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UpdateSettingsResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UpdateSettingsResponseDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\UpdateSettingsResponseDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UpdateSettingsResponseDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\UpdateSettingsResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:01:56.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Models\\User.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Models\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAywDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:31:34.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "VerifyOtpResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\VerifyOtpResponseDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\VerifyOtpResponseDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\VerifyOtpResponseDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\VerifyOtpResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA9wAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:54:16.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IOtpService.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\IOtpService.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Services\\IOtpService.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Services\\IOtpService.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Services\\IOtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:29:22.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OtpsController.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Controllers\\OtpsController.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Controllers\\OtpsController.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Controllers\\OtpsController.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Controllers\\OtpsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA9wEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:38:20.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\DTOs\\UserResponseDto.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\DTOs\\UserResponseDto.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\DTOs\\UserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA9wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:32:36.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DuplicateUserException.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Exceptions\\DuplicateUserException.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Exceptions\\DuplicateUserException.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Exceptions\\DuplicateUserException.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Exceptions\\DuplicateUserException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:04:41.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OtpType.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Enums\\OtpType.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Enums\\OtpType.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Enums\\OtpType.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Enums\\OtpType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:21:56.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Program.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Program.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Program.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA9wCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:30:30.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Otp.cs",
+              "DocumentMoniker": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Models\\Otp.cs",
+              "RelativeDocumentMoniker": "TonySuccarBackendAssessment\\Models\\Otp.cs",
+              "ToolTip": "C:\\Users\\tony\\source\\repos\\TonySuccarBackendAssessment\\TonySuccarBackendAssessment\\Models\\Otp.cs",
+              "RelativeToolTip": "TonySuccarBackendAssessment\\Models\\Otp.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:15:48.241Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

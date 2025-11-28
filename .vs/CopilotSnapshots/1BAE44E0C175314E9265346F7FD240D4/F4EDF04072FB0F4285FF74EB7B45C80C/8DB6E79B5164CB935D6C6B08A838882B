@@ -1,0 +1,19 @@
+﻿using TonySuccarBackendAssessment.Services;
+using Microsoft.AspNetCore.Mvc;
+
+namespace TonySuccarBackendAssessment.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class UsersController : ControllerBase
+    {
+        private readonly IUserService _userService;
+        //private readonly IOtpService _otpService;
+
+        public UserController(IUserService userService, IOtpService otpService)
+        {
+            _userService = userService;
+            _otpService = otpService;
+        }
+    }
+}

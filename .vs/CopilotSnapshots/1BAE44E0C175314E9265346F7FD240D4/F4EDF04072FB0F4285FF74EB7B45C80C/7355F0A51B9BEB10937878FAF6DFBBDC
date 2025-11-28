@@ -1,0 +1,11 @@
+﻿using TonySuccarBackendAssessment.Models;
+using TonySuccarBackendAssessment.Enums;
+
+namespace TonySuccarBackendAssessment.Services
+{
+    public interface IOtpService
+    {
+        Task<Otp> CreateOtpAsync(User user, OtpType type, TimeSpan ttl);
+        Task SendOtpAsync(Otp otp);
+    }
+}

@@ -1,0 +1,7 @@
+﻿using TonySuccarBackendAssessment.Models;
+
+public interface IUserService
+{
+    Task<User?> GetUserByICNumberAsync(string icNumber);
+    Task<(User? user, string? error)> CreateUserAsync(CreateUserRequest request);
+}

@@ -1,0 +1,41 @@
+﻿namespace TonySuccarBackendAssessment.Dtos
+{
+    /// <summary>
+    /// Response DTO for user data (excludes sensitive information like PinHash)
+    /// </summary>
+    public class UserResponseDto
+    {
+        /// <summary>User unique identifier</summary>
+        public Guid Id { get; set; }
+
+        /// <summary>User's full name</summary>
+        public string FullName { get; set; } = null!;
+
+        /// <summary>User's email address (normalized to lowercase)</summary>
+        public string Email { get; set; } = null!;
+
+        /// <summary>User's IC number (normalized to uppercase)</summary>
+        public string ICNumber { get; set; } = null!;
+
+        /// <summary>User's mobile number in E.164 format</summary>
+        public string MobileNumber { get; set; } = null!;
+
+        /// <summary>Whether the mobile number has been verified via OTP</summary>
+        public bool IsMobileVerified { get; set; }
+
+        /// <summary>Whether the email address has been verified via OTP</summary>
+        public bool IsEmailVerified { get; set; }
+
+        /// <summary>Whether the user has accepted the privacy policy</summary>
+        public bool PrivacyPolicyAccepted { get; set; }
+
+        /// <summary>Whether biometrics authentication is enabled</summary>
+        public bool BiometricsEnabled { get; set; }
+
+        /// <summary>Timestamp when the user account was created (UTC)</summary>
+        public DateTime CreatedAt { get; set; }
+
+        /// <summary>Timestamp when the user account was last updated (UTC)</summary>
+        public DateTime? UpdatedAt { get; set; }
+    }
+}
